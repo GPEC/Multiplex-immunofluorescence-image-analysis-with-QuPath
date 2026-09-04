@@ -2,7 +2,7 @@
 
 # Multiplex Immunofluorescence Image Analysis with QuPath
 
-[WARNING!] (2026-09-04): This repository is currently under active development and may contain default content.
+[WARNING!] (2026-09-04): This repository is currently under active development and might look a bit empty at the moment. Come back again soon to see what we've done.
 
 A hands-on workshop series covering the principles and practical workflows of multiplex immunofluorescence (mIF) image analysis using QuPath, a widely used open-source platform for digital pathology and bioimage analysis.
 
