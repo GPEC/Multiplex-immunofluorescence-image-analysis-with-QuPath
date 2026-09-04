@@ -71,7 +71,7 @@ No prior experience with QuPath is required.
 
 The complete workshop playlist is available on YouTube:
 
-Workshop Playlist: https://www.youtube.com/
+Workshop Playlist: [https://www.youtube.com/](https://youtube.com/playlist?list=PLY3Aa1iIbplc&si=3UGF4_IpKLW0aRlc)
 
 ## Resources
 Workshop Repository
