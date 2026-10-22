@@ -156,8 +156,8 @@ Please refer to the repository license for terms of use and redistribution.
 
 This workshop was developed to support the growing multiplex imaging and spatial biology community by providing accessible, practical training in reproducible image analysis using open-source tools.
 
-We would like to acknowledge the following people for their contributions to make the following resources avaialble:
-- Pete Bankhead and the QuPath team
+We would like to acknowledge the following people for their community contributions which this resource references:
+- Pete Bankhead and QuPath team
 - The Carpentries
 - Network of European Bioimage Analysts
 - The Image Data Repository
