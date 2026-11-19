@@ -1,5 +1,3 @@
-[![Website](https://github.com/carpentries/workshop-template/actions/workflows/website.yml/badge.svg)](https://github.com/carpentries/workshop-template/actions/workflows/website.yml)
-
 # Multiplex Immunofluorescence Image Analysis with QuPath
 
 [WARNING!] (2026-09-04): This repository is currently under active development and might look a bit empty at the moment. Come back again soon to see more.
