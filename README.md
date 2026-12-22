@@ -72,20 +72,13 @@ The complete workshop playlist is available on YouTube:
 Workshop Playlist: [Multiplex immunofluorescence image analysis with QuPath](https://youtube.com/playlist?list=PLY3Aa1iIbplc&si=3UGF4_IpKLW0aRlc)
 
 ## Resources
-Workshop Repository
+Workshop Repository: 📂 [GitHub Repository](https://github.com/GPEC/Multiplex-immunofluorescence-image-analysis-with-QuPath)
 
-📂 GitHub Repository
- https://github.com/GPEC/Multiplex-immunofluorescence-image-analysis-with-QuPath
+Workshop Website: 📖 [Read the Docs](https://multiplex-immunofluorescence-image-analysis-with-qupath.readthedocs.io/en/latest/)
 
-Presentation Slides
+Presentation Slides: 📑 [Zenodo Archive](https://doi.org/10.5281/zenodo.22084859)
 
-📑 Zenodo Archive
- https://doi.org/10.5281/zenodo.22084859
-
-QuPath
-
-🌐 QuPath Website
- https://qupath.github.io/
+QuPath: 🌐 [QuPath Website](https://qupath.github.io/)
 
 ## Repository Structure
 
